@@ -16,7 +16,9 @@ Summary of key performance indicators across the full conversion pipeline:
 - **Average Order Value (AOV):** 4,158 SAR
 - **Total Subscription Months:** 231 Months
 
-<img width="1920" height="1040" alt="Screenshot 2026-08-29 135212" src="https://github.com/user-attachments/assets/db9b025d-a9d1-4dc9-8651-f9e2691a0c96" />
+<img width="1920" height="1040" alt="E-commerce funnel report: KPI cards, channel table, sales rep table" src="https://github.com/user-attachments/assets/db9b025d-a9d1-4dc9-8651-f9e2691a0c96" />
+
+*The report page: date slicers, the KPI cards, the channel table, and the sales rep table.*
 
 ---
 
@@ -40,8 +42,9 @@ Analyzes customer subscription duration (in months) across marketing channels:
 - **TikTok:** Highest overall subscription volume (24 customers at 1 month, 20 customers at 3 months).
 - **Cold Outreach:** Strong retention density (11 customers at 1 month, 16 customers at 3 months).
 
-<img width="1920" height="1040" alt="Screenshot 2026-08-29 135222" src="https://github.com/user-attachments/assets/490907cd-1e3e-42d2-a326-c3ca5d270a20" />
+<img width="1920" height="1040" alt="E-commerce funnel report: deals by channel, deals by rep, subscription cohorts" src="https://github.com/user-attachments/assets/490907cd-1e3e-42d2-a326-c3ca5d270a20" />
 
+*The lower half of the report: total deals by marketing channel, total deals by sales rep, and the subscription-month cohort table.*
 
 ---
 
@@ -63,3 +66,4 @@ Sales Meeting Scheduled (Meeting Conversion Tracking)
 Deal Closing & Negotiation (Rep Performance Attribution)
        ↓
 Revenue Realization & Subscription Retention (Cohort Tracking)
+```
