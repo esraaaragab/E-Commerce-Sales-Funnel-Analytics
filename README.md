@@ -2,6 +2,8 @@
 
 An end-to-end Data Analysis and Business Intelligence report built using **Advanced Microsoft Excel**. This project tracks the complete e-commerce sales funnel lifecycle—from lead generation and channel attribution to sales representative performance and subscription retention metrics (spanning 01 Jan 2025 to 01 Jan 2026).
 
+**Data:** the company's private CRM export; not included in this repository.
+
 ---
 
 ## 📌 Executive Dashboard Overview
